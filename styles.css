@@ -1,0 +1,207 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --accent: #ff5722;
+    --dark: #111111;
+    --muted: #666666;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--dark);
+}
+
+.brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent);
+}
+
+.hero {
+    min-height: 520px;
+    display: grid;
+    place-items: center;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+        url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1600&q=80")
+        center/cover;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.1;
+}
+
+.hero p {
+    margin: 12px 0 22px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero .eyebrow {
+    color: white;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 5px;
+    padding: 12px 24px;
+    background: var(--accent);
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.section {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 70px 20px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+}
+
+.bike-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body p {
+    margin: 6px 0 12px;
+    color: var(--muted);
+}
+
+.text-link {
+    display: block;
+    margin-top: 12px;
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page-banner {
+    padding: 70px 20px;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+.page-banner h1 {
+    margin-top: 5px;
+    font-size: 48px;
+}
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-details p {
+    margin: 12px 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 12px;
+    font: inherit;
+}
+
+.contact-form .button {
+    align-self: flex-start;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: var(--dark);
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1,
+    .page-banner h1 {
+        font-size: 36px;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
